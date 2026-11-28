@@ -62,8 +62,10 @@
       {% for clave, nombre, url in secciones %}
       <a href="{{ rel(url) }}"{% if seccion_activa == clave %} aria-current="page"{% endif %}>{{ nombre }}</a>
       {% endfor %}
+      <a class="menu__palas" href="https://palareview.com/" target="_blank" rel="noopener">{{ t.palas }}</a>
       <a class="menu__nl" href="{{ rel(prefijo ~ 'newsletter/') }}"{% if seccion_activa == 'newsletter' %} aria-current="page"{% endif %}>{{ t.newsletter }}</a>
     </nav>
+    <a class="cabecera__palas" href="https://palareview.com/" target="_blank" rel="noopener">{{ t.palas }}</a>
   </div>
 </header>
 
@@ -84,6 +86,7 @@
       <a href="{{ rel(url) }}">{{ nombre }}</a>
       {% endfor %}
       <a href="{{ rel(prefijo ~ 'newsletter/') }}">{{ t.newsletter }}</a>
+      <a href="https://palareview.com/" target="_blank" rel="noopener">{{ t.palas }}</a>
       {% if sitio.redes.instagram %}<a href="{{ sitio.redes.instagram }}" rel="me noopener" target="_blank">Instagram</a>{% endif %}
       {% if sitio.redes.tiktok %}<a href="{{ sitio.redes.tiktok }}" rel="me noopener" target="_blank">TikTok</a>{% endif %}
       <a href="{{ rel(prefijo ~ 'feed.xml') }}">RSS</a>

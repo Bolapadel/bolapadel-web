@@ -52,7 +52,7 @@ MESES = {
 
 TEXTOS = {
     "es": {
-        "portada": "Portada", "newsletter": "Newsletter", "suscribete": "Suscríbete",
+        "portada": "Portada", "newsletter": "Newsletter", "suscribete": "Suscríbete", "palas": "Buscador de palas",
         "lo_ultimo": "Lo último", "por": "Por", "min_lectura": "min de lectura", "actualizada": "Actualizada el",
         "compartir": "Compartir", "copiar": "Copiar enlace", "copiado": "Enlace copiado",
         "sigue_leyendo": "Sigue leyendo", "ver_todo": "Ver todo",
@@ -90,7 +90,7 @@ TEXTOS = {
         "codigos_dto": "de descuento", "copiar_codigo": "Copiar", "codigo_copiado": "Copiado",
     },
     "en": {
-        "portada": "Home", "newsletter": "Newsletter", "suscribete": "Subscribe",
+        "portada": "Home", "newsletter": "Newsletter", "suscribete": "Subscribe", "palas": "Racket finder",
         "lo_ultimo": "Latest", "por": "By", "min_lectura": "min read", "actualizada": "Updated",
         "compartir": "Share", "copiar": "Copy link", "copiado": "Link copied",
         "sigue_leyendo": "Keep reading", "ver_todo": "See all",
