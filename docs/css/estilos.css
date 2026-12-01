@@ -169,6 +169,8 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   padding: 3px 10px;
 }
 .idioma:hover { background: rgba(255, 255, 255, .12); }
+/* Buscador de palas (PalaReview): en el menú en ordenador; en el móvil, en una línea propia debajo del menú para no tapar la newsletter */
+.cabecera__palas { display: none; }
 
 /* ---------------------------------------------------------------- cabecera */
 .cabecera { background: var(--superficie); border-bottom: 4px solid var(--azul); }
@@ -205,6 +207,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .menu::-webkit-scrollbar { display: none; }
   .menu a { font-size: 1.02rem; padding: 10px 10px; flex: none; }
   .menu a.menu__nl { margin-left: auto; padding: 7px 12px; margin-block: 4px; }
+  .menu a.menu__palas { display: none; }
+  .cabecera__palas {
+    display: block; font-family: var(--f-titular); font-weight: 700; font-size: 1.02rem;
+    letter-spacing: .04em; text-transform: uppercase; text-decoration: none;
+    color: var(--tinta); padding: 8px 10px 10px; margin-top: 2px; border-top: 1px solid var(--linea);
+  }
 }
 
 /* ---------------------------------------------------------------- portadas (tipográficas o con foto) */
