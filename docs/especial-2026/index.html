@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Especial 2026 · Bola Pádel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="La temporada de pádel 2026 en cien páginas: los torneos, los mejores del año, las despedidas y cinco voces invitadas. Gratis, de Bola Pádel.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Especial 2026 · Bola Pádel"><meta property="og:description" content="La temporada de pádel 2026 en cien páginas. Gratis."><meta property="og:url" content="https://bolapadel.es/especial-2026/"><meta property="og:image" content="https://bolapadel.es/especial-2026/compartir.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+/* Visor de la revista: mesa azul marino, la revista en el centro y una barra fina arriba y otra abajo */
+@font-face{font-family:'Saira Condensed';font-weight:700;src:url(fuentes/saira-condensed-latin-700-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Saira;font-weight:600;src:url(fuentes/saira-latin-600-normal.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--mesa:#0B1B33;--barra:#081426;--papel:#F6F5F0;--lima:#9BB929;--gris:#A9B4C6}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--mesa);color:#fff;font:600 15px/1.3 Saira,Arial,sans-serif;overflow:hidden;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100dvh}
+button,a.b{font:inherit;color:inherit;background:none;border:0;border-radius:6px;min-height:44px;min-width:44px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;text-decoration:none;white-space:nowrap}
+button:hover,a.b:hover{background:#ffffff1a}
+:focus-visible{outline:2px solid var(--lima);outline-offset:2px}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;align-items:center;gap:6px;background:var(--barra);padding:4px max(10px,env(safe-area-inset-right)) 4px max(10px,env(safe-area-inset-left))}
+header .marca{padding:0 6px 0 0;gap:10px;margin-right:auto}
+header .marca:hover{background:none}
+header img{width:36px;height:36px;display:block}
+header h1{margin:0;font:700 21px/1 'Saira Condensed','Arial Narrow',Arial,sans-serif;letter-spacing:.3px}
+header .nl{background:var(--lima);color:var(--mesa);min-height:36px;padding:0 14px}
+header .nl:hover{background:#b3d13a}
+</style>
+<header>
+  <a class="b marca" href="https://bolapadel.es" aria-label="Volver a bolapadel.es"><img src="logo.png" alt="" width="36" height="36"><h1>Especial 2026</h1></a>
+  <button id="abre-indice"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Índice</button>
+  <a class="b nl" href="https://bolapadel.es/newsletter/" target="_blank" rel="noopener">Newsletter</a>
+</header>
+
+<style>
+#mesa{touch-action:pan-y;position:relative;display:grid;place-items:center;overflow:hidden;padding:10px}
+#caja{transition:transform .7s ease}
+@media (hover:hover) and (pointer:fine){#caja{filter:drop-shadow(0 14px 34px #0009)}} /* en el móvil no: frenaría el paso de página */
+.hoja{background:#14284A;overflow:hidden}
+#lupa .hoja{position:relative}
+.hoja img{width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}
+.hoja a{position:absolute;border-radius:4px}
+@media (hover:hover){.hoja a:hover{background:#9bb92930}}
+.paso{position:absolute;top:50%;translate:0 -50%;width:52px;height:88px;background:#0814268c;z-index:5}
+.paso:hover{background:var(--lima);color:var(--mesa)}
+#ant{left:10px}#sig{right:10px}
+.paso[disabled]{visibility:hidden}
+#mesa.justo .paso{top:auto;bottom:8px;translate:0 0;height:48px}
+@media (max-width:619px){.paso{display:none}#mesa{padding:0 0 4px}}
+#aviso{position:absolute;left:50%;bottom:18px;translate:-50% 0;width:min(330px,88vw);background:var(--papel);color:var(--mesa);border-radius:8px;padding:13px 16px;text-align:center;font-size:15px;line-height:1.4;z-index:8;transition:opacity .4s;pointer-events:none}
+#aviso.fuera{opacity:0}
+</style>
+<main id="mesa">
+  <div id="caja"></div>
+  <button id="ant" class="paso" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="sig" class="paso" aria-label="Página siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div id="aviso" hidden></div>
+</main>
+
+<style>
+footer{background:var(--barra);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;padding:2px 10px calc(2px + env(safe-area-inset-bottom))}
+#num{min-width:88px;font-variant-numeric:tabular-nums}
+#num b{font-weight:600;color:var(--lima)}
+#barra{width:100%;accent-color:var(--lima);height:44px;margin:0;cursor:pointer}
+footer div{display:flex}
+#dobles[aria-pressed=true]{color:var(--lima)}
+@media (max-width:899px){footer .t{display:none}}
+@media (max-width:619px){#dobles{display:none}}
+</style>
+<footer>
+  <span id="num" aria-live="polite"></span>
+  <input id="barra" type="range" min="1" max="101" value="1" aria-label="Ir a una página">
+  <div>
+    <button id="dobles" aria-pressed="true" aria-label="Ver a doble página"><svg viewBox="0 0 24 24"><path d="M12 6v14M12 6C10 4.5 7 4 3 4v14c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2z"/></svg></button>
+    <button id="ampliar" aria-label="Ampliar la página"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg><span class="t">Ampliar</span></button>
+    <button id="compartir" aria-label="Compartir esta página" hidden><svg viewBox="0 0 24 24"><path d="M12 15V3M7.5 7L12 2.5 16.5 7M5 12v8h14v-8"/></svg><span class="t">Compartir</span></button>
+    <button id="bajar" aria-label="Descargar en PDF"><svg viewBox="0 0 24 24"><path d="M12 3v12M7.5 11L12 15.5 16.5 11M5 20h14"/></svg><span class="t">Descargar</span></button>
+    <button id="completa" aria-label="Pantalla completa" hidden><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+</footer>
+
+<style>
+/* Página ampliada: se mueve con el dedo en las dos direcciones */
+#lupa{position:fixed;inset:0;z-index:20;background:var(--mesa);overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#lupa .hoja{margin:0 auto;aspect-ratio:1497/2116}
+.fijo{position:fixed;z-index:22;display:flex;gap:6px}
+.fijo button{background:var(--barra);border:1px solid #ffffff2e}
+#lupa-pie{right:12px;bottom:calc(14px + env(safe-area-inset-bottom))}
+/* Móvil en horizontal: sin barras, para que la doble página quepa lo más grande posible */
+#flota{right:10px;bottom:10px;z-index:12;display:none}
+@media (max-height:500px) and (orientation:landscape){header,footer{display:none}body{grid-template-rows:minmax(0,1fr)}#mesa{padding:4px}#flota{display:flex}.paso{display:inline-flex;height:120px}#aviso{bottom:8px}}
+/* Índice */
+#indice{position:fixed;inset:0;z-index:30;background:var(--papel);color:var(--mesa);overflow-y:auto;padding:14px 20px 40px}
+#indice .dentro{max-width:640px;margin:0 auto}
+#indice h2{font:700 34px/1 'Saira Condensed','Arial Narrow',Arial,sans-serif;margin:0;color:#195295}
+#indice .cab{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-14px;background:var(--papel);padding:8px 0}
+#indice a{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center;min-height:48px;padding:6px 0;border-top:1px solid #0b1b3324;color:inherit;text-decoration:none;font-size:16px}
+#indice a b{font:700 22px/1 'Saira Condensed','Arial Narrow',Arial,sans-serif;color:#195295}
+#indice a:hover{background:#9bb9292e}
+#indice button:hover{background:#0b1b3314}
+/* Descarga a cambio de la newsletter */
+#descarga{position:fixed;inset:0;z-index:40;background:#060f1dd9;display:grid;place-items:center;padding:16px;overflow:auto}
+#descarga .tarjeta{position:relative;width:min(440px,100%);background:var(--papel);color:var(--mesa);border-radius:10px;padding:26px 24px 24px}
+#descarga .cierra{position:absolute;top:6px;right:6px}
+#descarga .cierra:hover{background:#0b1b3314}
+.descarga__titulo{font:700 30px/1.02 'Saira Condensed','Arial Narrow',Arial,sans-serif;color:#195295;margin:0 40px 8px 0}
+.descarga__texto,.descarga__msg{font-size:16px;line-height:1.45;margin:0 0 16px}
+.descarga__msg{margin:12px 0 0;color:#8a2b12}
+.descarga__form{display:grid;gap:10px}
+.descarga__form input{width:100%;min-height:48px;font:inherit;font-size:16px;color:var(--mesa);background:#fff;border:2px solid #0b1b3340;border-radius:6px;padding:0 14px}
+#descarga .boton{background:var(--lima);color:var(--mesa);min-height:50px;font-size:17px;width:100%;display:flex;align-items:center;justify-content:center;border-radius:6px;text-decoration:none;cursor:pointer}
+#descarga .boton:hover{background:#b3d13a}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+<div id="flota" class="fijo"><button id="flota-indice" aria-label="Índice"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span id="flota-num"></span></button></div>
+<div id="lupa" hidden></div>
+<div id="lupa-pie" class="fijo" hidden>
+  <button id="lupa-ant" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="lupa-sig" aria-label="Página siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button id="lupa-cierra">Volver</button>
+</div>
+<nav id="indice" hidden><div class="dentro"><div class="cab"><h2>Dentro</h2><button id="cierra-indice" aria-label="Cerrar el índice"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="lista"></div></div></nav>
+
+<div id="descarga" role="dialog" aria-modal="true" aria-label="Descargar la revista" hidden><div class="tarjeta"><button class="cierra" id="cierra-descarga" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="descarga-caja" data-descarga></div></div></div>
+
+<script src="descarga.js"></script>
+<script src="page-flip.js"></script>
+<script>
+{
+const N=101, PROP=1497/2116;
+const ENLACES={"1": [{"x": 0.0, "y": 94.52, "w": 99.93, "h": 5.49, "u": "https://palareview.com/", "t": "Abrir palareview.com"}], "2": [{"x": 6.71, "y": 18.78, "w": 86.58, "h": 3.56, "p": 3, "t": "Editorial"}, {"x": 6.71, "y": 22.34, "w": 86.58, "h": 3.56, "p": 4, "t": "2026 en cifras"}, {"x": 6.71, "y": 25.91, "w": 86.58, "h": 3.56, "p": 6, "t": "La final de Barcelona"}, {"x": 6.71, "y": 29.47, "w": 86.58, "h": 3.56, "p": 8, "t": "La temporada, torneo a torneo"}, {"x": 6.71, "y": 33.03, "w": 86.58, "h": 3.56, "p": 9, "t": "Los números 1"}, {"x": 6.71, "y": 36.59, "w": 86.58, "h": 3.56, "p": 10, "t": "Galán y Chingotto"}, {"x": 6.71, "y": 40.16, "w": 86.58, "h": 3.56, "p": 11, "t": "Lebrón y Augsburger"}, {"x": 6.71, "y": 43.72, "w": 86.58, "h": 3.56, "p": 12, "t": "El femenino más abierto"}, {"x": 6.71, "y": 47.28, "w": 86.58, "h": 3.56, "p": 13, "t": "La revelación"}, {"x": 6.71, "y": 50.85, "w": 86.58, "h": 3.56, "p": 15, "t": "Torneo a torneo: las 23 crónicas"}, {"x": 6.71, "y": 54.41, "w": 86.58, "h": 3.56, "p": 40, "t": "Jugadores: el top 10 masculino y femenino"}, {"x": 6.71, "y": 57.97, "w": 86.58, "h": 3.56, "p": 63, "t": "Números: rankings, récords, cara a cara"}, {"x": 6.71, "y": 61.54, "w": 86.58, "h": 3.56, "p": 69, "t": "Cambios de pareja y marcas"}, {"x": 6.71, "y": 65.1, "w": 86.58, "h": 3.56, "p": 72, "t": "Más pádel: Mundial, Hexagon, Reserve Cup, Summit, FIP, NAC"}, {"x": 6.71, "y": 68.66, "w": 86.58, "h": 3.56, "p": 82, "t": "Lesiones: números 1 con muletas y la vuelta de Chipi Muñoz"}, {"x": 6.71, "y": 72.23, "w": 86.58, "h": 3.56, "p": 83, "t": "Despedidas: Ale Salazar, Miguel Lamperti y Jorge Martínez"}, {"x": 6.71, "y": 75.79, "w": 86.58, "h": 3.56, "p": 86, "t": "Premios Bola Pádel 2026"}, {"x": 6.71, "y": 79.35, "w": 86.58, "h": 3.56, "p": 87, "t": "Otras voces: cinco firmas invitadas"}, {"x": 6.71, "y": 82.92, "w": 86.58, "h": 3.56, "p": 95, "t": "Lo que viene en 2027"}], "14": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://padelproshop.com/discount/BOLAPADEL", "t": "Abrir padelproshop.com/discount/BOLAPADEL"}], "39": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://aceprogrip.es", "t": "Abrir aceprogrip.es"}], "51": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://palareview.com", "t": "Abrir palareview.com"}], "62": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://samogrip.com", "t": "Abrir samogrip.com"}], "71": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://acepadshop.com", "t": "Abrir acepadshop.com"}], "77": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://sun-padel.com", "t": "Abrir sun-padel.com"}], "87": [{"x": 27.44, "y": 24.41, "w": 15.71, "h": 2.2, "u": "https://www.instagram.com/angiefabregues/", "t": "Abrir instagram.com/angiefabregues"}], "88": [{"x": 17.62, "y": 32.79, "w": 10.34, "h": 2.2, "u": "https://www.instagram.com/padelspain/", "t": "Abrir instagram.com/padelspain"}], "92": [{"x": 17.37, "y": 28.15, "w": 16.99, "h": 2.2, "u": "https://www.instagram.com/marina_infopadel/", "t": "Abrir instagram.com/marina_infopadel"}], "94": [{"x": 27.44, "y": 31.81, "w": 12.1, "h": 2.2, "u": "https://www.instagram.com/pau_alsa99/", "t": "Abrir instagram.com/pau_alsa99"}], "99": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://siroko.com", "t": "Abrir siroko.com"}], "101": [{"x": 14.0, "y": 10.0, "w": 72.0, "h": 78.0, "u": "https://bolapadel.es", "t": "Abrir bolapadel.es"}]};
+const INDICE=[[3, "Editorial"], [4, "2026 en cifras"], [6, "La final de Barcelona"], [8, "La temporada, torneo a torneo"], [9, "Los números 1"], [10, "Galán y Chingotto"], [11, "Lebrón y Augsburger"], [12, "El femenino más abierto"], [13, "La revelación"], [15, "Torneo a torneo: las 23 crónicas"], [40, "Jugadores: el top 10 masculino y femenino"], [63, "Números: rankings, récords, cara a cara"], [69, "Cambios de pareja y marcas"], [72, "Más pádel: Mundial, Hexagon, Reserve Cup, Summit, FIP, NAC"], [82, "Lesiones: números 1 con muletas y la vuelta de Chipi Muñoz"], [83, "Despedidas: Ale Salazar, Miguel Lamperti y Jorge Martínez"], [86, "Premios Bola Pádel 2026"], [87, "Otras voces: cinco firmas invitadas"], [95, "Lo que viene en 2027"]];
+const $=id=>document.getElementById(id);
+const enWeb=/(^|\.)bolapadel\.es$/.test(location.hostname);
+const raton=matchMedia('(hover:hover) and (pointer:fine)').matches; /* con ratón se puede tirar de la esquina; con el dedo, se desliza */
+let actual=1, libro=null, doble=null, elegido=0;
+
+/* Una página: su imagen (se pide cuando toca) y las zonas que se pueden pulsar */
+function hoja(n){
+  const d=document.createElement('div'); d.className='hoja'; d.dataset.n=n;
+  const i=document.createElement('img'); i.alt='Página '+n; i.draggable=false; i.decoding='async'; d.append(i);
+  for(const e of ENLACES[n]||[]){
+    const a=document.createElement('a');
+    a.style.cssText=`left:${e.x}%;top:${e.y}%;width:${e.w}%;height:${e.h}%`;
+    if(e.u){a.href=e.u;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',e.t)}
+    else{a.href='#'+e.p;a.setAttribute('aria-label',e.t);a.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();cierraLupa();ir(e.p)})}
+    d.append(a);
+  }
+  return d;
+}
+const pide=d=>{const i=d&&d.firstChild;if(i&&!i.getAttribute('src'))i.src='p/'+String(d.dataset.n).padStart(3,'0')+'.webp'};
+
+/* La revista: pasando páginas, a una o a dos */
+function monta(){
+  const m=$('mesa'), c=getComputedStyle(m), an=m.clientWidth-parseFloat(c.paddingLeft)*2, al=m.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom);
+  const dos=elegido?elegido===2:an>al?an>=480:raton&&an>=620; /* doble página siempre que hay ancho; en un móvil o una tableta de pie, una */
+  const pasos=an>=700?(raton&&an<1000?0:130):0;
+  const pw=Math.floor(dos?Math.min((an-pasos)/2,al*PROP):Math.min(an-pasos,al*PROP));
+  $('caja').style.width=(dos?pw*2:pw)+'px';
+  m.classList.toggle('justo',!pasos&&al-pw/PROP>110); /* sin sitio a los lados: las flechas, debajo */
+  $('dobles').setAttribute('aria-pressed',String(dos)); $('dobles').title=dos?'Ver una página':'Ver dos páginas';
+  if(libro&&dos===doble){const n=actual;libro.update();actual=n; if(!parejas().includes(libro.getCurrentPageIndex()+1))libro.turnToPage(n-1);actual=n;pinta();return}
+  if(libro)libro.destroy();
+  doble=dos;
+  const b=document.createElement('div'); $('caja').replaceChildren(b);
+  libro=new St.PageFlip(b,{width:1497,height:2116,size:'stretch',minWidth:dos?60:3000,maxWidth:3000,minHeight:60,maxHeight:4000,showCover:true,usePortrait:true,startPage:actual-1,maxShadowOpacity:.45,flippingTime:650,mobileScrollSupport:true,disableFlipByClick:raton&&dos,useMouseEvents:raton&&dos});
+  libro.loadFromHTML(Array.from({length:N},(_,k)=>hoja(k+1)));
+  b.style.minWidth=b.style.minHeight='0'; b.style.maxWidth='none'; /* el tamaño lo pone #caja */
+  libro.update();
+  libro.on('flip',e=>{actual=e.data+1;pinta()});
+  b.addEventListener('click',toca);
+  coloca();pinta();
+}
+const parejas=()=>doble&&actual>1&&actual<N?[actual-(actual%2),actual-(actual%2)+1]:[actual];
+function coloca(){$('caja').style.transform=doble&&actual===1?'translateX(-25%)':''}
+function pinta(){
+  const q=doble===null?[actual]:parejas();
+  if(libro){for(let k=-3;k<7;k++){const n=actual+k;if(n>0&&n<=N)pide(document.querySelector(`#caja .hoja[data-n="${n}"]`))}coloca()}
+  $('num').innerHTML=`<b>${q.join('-')}</b> de ${N}`; $('flota-num').textContent=q.join('-');
+  $('barra').value=actual; $('ant').disabled=actual===1; $('sig').disabled=q[q.length-1]===N;
+  try{history.replaceState(null,'','#'+actual)}catch(e){}
+}
+function ir(n){
+  n=Math.max(1,Math.min(N,n)); actual=n;
+  for(let k=-2;k<4;k++)pide(document.querySelector(`#caja .hoja[data-n="${n+k}"]`));
+  libro.turnToPage(n-1);actual=n;pinta();
+}
+const pasa=s=>{if(doble&&actual===1&&s>0)$('caja').style.transform='';if(doble&&actual>1&&actual<4&&s<0)$('caja').style.transform='translateX(-25%)';for(let k=-3;k<7;k++)pide(document.querySelector(`#caja .hoja[data-n="${actual+k}"]`));s>0?libro.flipNext():libro.flipPrev()};
+/* Tocar: en los bordes pasa página; en el centro amplía */
+function toca(e){
+  if(e.target.closest('a')||libro.getState()!=='read')return;
+  const h=e.target.closest('.hoja'); if(!h)return;
+  const r=$('caja').getBoundingClientRect(), x=(e.clientX-r.left)/r.width, borde=doble?.09:.17;
+  if(x<borde&&actual>1)return pasa(-1); if(x>1-borde&&actual<N)return pasa(1);
+  const q=h.getBoundingClientRect(); amplia(+h.dataset.n,(e.clientX-q.left)/q.width,(e.clientY-q.top)/q.height);
+}
+
+/* Con el dedo: deslizar pasa página, pellizcar amplía */
+let dedo=null;
+$('mesa').addEventListener('touchstart',e=>{
+  if(e.touches.length===2){const x=(e.touches[0].clientX+e.touches[1].clientX)/2,y=(e.touches[0].clientY+e.touches[1].clientY)/2;dedo=null;const h=document.elementFromPoint(x,y)?.closest('.hoja');if(h){const q=h.getBoundingClientRect();amplia(+h.dataset.n,(x-q.left)/q.width,(y-q.top)/q.height)}return}
+  dedo={x:e.touches[0].clientX,y:e.touches[0].clientY};
+},{passive:true});
+$('mesa').addEventListener('touchend',e=>{
+  if(!dedo)return; const t=e.changedTouches[0],dx=t.clientX-dedo.x,dy=t.clientY-dedo.y; dedo=null;
+  if(Math.abs(dx)>36&&Math.abs(dx)>Math.abs(dy)*1.3){if(dx<0&&actual<N)pasa(1);if(dx>0&&actual>1)pasa(-1)}
+},{passive:true});
+
+/* Página ampliada */
+let vista=0;
+function amplia(n,fx=0,fy=0){
+  const an=innerWidth, z=an<700?Math.round(an*2.15):Math.min(1500,Math.round(an*.94));
+  const d=hoja(n); d.style.width=z+'px'; pide(d); vista=n;
+  $('lupa').replaceChildren(d); $('lupa').hidden=$('lupa-pie').hidden=false;
+  $('lupa').scrollLeft=fx*z-an/2; $('lupa').scrollTop=fy*z/PROP-innerHeight/2;
+  $('lupa-ant').disabled=n===1; $('lupa-sig').disabled=n===N;
+  d.addEventListener('click',e=>{if(!e.target.closest('a'))cierraLupa()});
+}
+function cierraLupa(){if($('lupa').hidden)return;$('lupa').hidden=$('lupa-pie').hidden=true;$('lupa').replaceChildren();if(!parejas().includes(vista))ir(vista)}
+
+const ajusta=monta;
+let espera=0; addEventListener('resize',()=>{clearTimeout(espera);espera=setTimeout(()=>{cierraLupa();ajusta()},140)});
+
+/* Índice */
+$('lista').replaceChildren(...INDICE.map(([p,t])=>{const a=document.createElement('a'),b=document.createElement('b');a.href='#'+p;b.textContent=p;a.append(b,t);a.onclick=e=>{e.preventDefault();$('indice').hidden=true;cierraLupa();ir(p)};return a}));
+$('abre-indice').onclick=$('flota-indice').onclick=()=>{$('indice').hidden=false;$('indice').scrollTop=0;$('cierra-indice').focus()};
+$('cierra-indice').onclick=()=>$('indice').hidden=true;
+
+/* Botones y teclado */
+$('ant').onclick=()=>pasa(-1); $('sig').onclick=()=>pasa(1);
+$('barra').oninput=e=>{$('num').innerHTML=`<b>${e.target.value}</b> de ${N}`}; $('barra').onchange=e=>ir(+e.target.value);
+$('ampliar').onclick=()=>amplia(parejas()[0]);
+$('dobles').onclick=()=>{elegido=doble?1:2;monta()};
+$('lupa-ant').onclick=()=>amplia(vista-1); $('lupa-sig').onclick=()=>amplia(vista+1); $('lupa-cierra').onclick=cierraLupa;
+addEventListener('keydown',e=>{
+  if(!$('descarga').hidden){if(e.key==='Escape')cierraDescarga();return}
+  if(e.target.id==='barra')return;
+  if(e.key==='Escape'){if(!$('indice').hidden)$('indice').hidden=true;else cierraLupa();return}
+  if(!$('indice').hidden)return;
+  const s={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];
+  if(s){e.preventDefault();if($('lupa').hidden)pasa(s);else if(vista+s>0&&vista+s<=N)amplia(vista+s)}
+  if(e.key==='Home')ir(1); if(e.key==='End')ir(N);
+});
+addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1));if(n&&n!==actual)ir(n)});
+const cierraDescarga=()=>$('descarga').hidden=true;
+$('bajar').onclick=()=>{$('descarga').hidden=false;$('descarga').querySelector('input[type=email],.descarga__pdf')?.focus()};
+$('cierra-descarga').onclick=cierraDescarga; $('descarga').onclick=e=>{if(e.target===$('descarga'))cierraDescarga()};
+if(!enWeb&&parent!==window)document.querySelector('.marca').onclick=e=>{e.preventDefault();parent.postMessage('cierra-revista','*')}; /* solo en la vista previa */
+if(document.fullscreenEnabled&&innerWidth>=700){$('completa').hidden=false;$('completa').onclick=()=>{(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{})}}
+if(enWeb){
+  $('compartir').hidden=false;
+  $('compartir').onclick=async()=>{const url=location.origin+location.pathname+(actual>1?'#'+actual:'');try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);avisa('Enlace copiado')}}catch(e){}};
+}
+function avisa(t,ms=2200){const a=$('aviso');a.textContent=t;a.hidden=false;a.classList.remove('fuera');clearTimeout(avisa.t);avisa.t=setTimeout(()=>{a.classList.add('fuera');setTimeout(()=>a.hidden=true,450)},ms)}
+
+actual=Math.max(1,Math.min(N,parseInt(location.hash.slice(1))||1));
+ajusta();
+if(!raton&&innerWidth<700)avisa('Desliza para pasar página y toca para ampliar. Si giras el móvil, la ves a doble página.',6500);
+}
+</script>
+</body>
+</html>
