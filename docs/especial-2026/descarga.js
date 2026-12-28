@@ -10,7 +10,7 @@
 
   function lista(caja, texto) { // ya está dentro: el botón de descarga
     caja.innerHTML = '<p class="descarga__titulo"></p><p class="descarga__texto"></p><a class="boton descarga__pdf">Descargar PDF (13 MB)</a>';
-    caja.children[0].textContent = '¡Dentro!';
+    caja.children[0].textContent = 'Aquí la tienes';
     caja.children[1].textContent = texto;
     var a = caja.lastChild;
     if (enWeb) { a.href = PDF; a.setAttribute('download', ''); }
@@ -37,7 +37,7 @@
         b.disabled = false; b.textContent = original;
         if (!ok) { msg.textContent = 'No se ha podido completar. Revisa el correo y vuelve a intentarlo en un momento.'; msg.hidden = false; return; }
         if (enWeb) guarda();
-        var a = lista(caja, enWeb ? 'La descarga empieza sola. Si te llega un correo para confirmar, ábrelo y listo.' : 'Esto es una prueba: no se ha apuntado a nadie.');
+        var a = lista(caja, enWeb ? 'La descarga empieza sola. Si es tu primera vez, te acabo de mandar un correo. Ábrelo y confirma: sin eso no entras en la lista.' : 'Esto es una prueba: no se ha apuntado a nadie.');
         if (enWeb) a.click(); else a.focus();
       };
       if (!enWeb) { setTimeout(function () { fin(true); }, 500); return; }

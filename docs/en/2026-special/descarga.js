@@ -5,15 +5,15 @@
   var ingles = document.documentElement.lang === 'en';
   var PDF = base + (ingles ? 'Bola-Padel-2026-Special.pdf' : 'Especial-Bola-Padel-2026.pdf');
   var T = ingles ? {
-    pdf: 'Download PDF (13 MB)', dentro: 'You\u2019re in!', ya: 'You\u2019re already on the newsletter. The magazine is yours.',
+    pdf: 'Download PDF (13 MB)', dentro: 'Here it is', ya: 'You\u2019re already on the newsletter. The magazine is yours.',
     titulo: 'Take it with you', texto: 'Join the Bola P\u00e1del newsletter and download the magazine as a PDF. One email a week, in Spanish. It\u2019s free, and you can unsubscribe any time.',
     correo: 'Your email', boton: 'Sign up and download', enviando: 'Signing up\u2026', error: 'Something went wrong. Check your email address and try again in a moment.',
-    ok: 'Your download starts by itself. If you get a confirmation email, open it and you\u2019re done.', prueba: 'This is only a test: nobody has been signed up.', aqui: 'On the website, the PDF downloads here'
+    ok: 'Your download starts by itself. If it\u2019s your first time, I\u2019ve just sent you an email. Open it and confirm: without that, you\u2019re not on the list.', prueba: 'This is only a test: nobody has been signed up.', aqui: 'On the website, the PDF downloads here'
   } : {
-    pdf: 'Descargar PDF (13 MB)', dentro: '¡Dentro!', ya: 'Ya estás en la newsletter. La revista es tuya.',
+    pdf: 'Descargar PDF (13 MB)', dentro: 'Aquí la tienes', ya: 'Ya estás en la newsletter. La revista es tuya.',
     titulo: 'Llévatela en PDF', texto: 'Apúntate a la newsletter de Bola Pádel y te la descargas. Un correo a la semana, gratis, y te das de baja cuando quieras.',
     correo: 'Tu correo', boton: 'Apuntarme y descargar', enviando: 'Apuntando…', error: 'No se ha podido completar. Revisa el correo y vuelve a intentarlo en un momento.',
-    ok: 'La descarga empieza sola. Si te llega un correo para confirmar, ábrelo y listo.', prueba: 'Esto es una prueba: no se ha apuntado a nadie.', aqui: 'En la web, aquí baja el PDF'
+    ok: 'La descarga empieza sola. Si es tu primera vez, te acabo de mandar un correo. Ábrelo y confirma: sin eso no entras en la lista.', prueba: 'Esto es una prueba: no se ha apuntado a nadie.', aqui: 'En la web, aquí baja el PDF'
   };
   var ALTA = 'https://assets.mailerlite.com/jsonp/1451964/forms/186985958894208872/subscribe'; // el mismo formulario de MailerLite que ya usa la web
   var enWeb = /(^|\.)bolapadel\.es$/.test(location.hostname);
