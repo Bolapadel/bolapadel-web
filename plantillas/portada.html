@@ -1,6 +1,33 @@
 {% extends "base.html" %}
 {% import "_piezas.html" as p with context %}
 {% block contenido %}
+{% if sitio.revista and sitio.revista[idioma] %}{% set r = sitio.revista[idioma] %}
+<section class="revista">
+  <div class="envoltura revista__in">
+    <a class="revista__pila" href="{{ rel(r.ruta) }}" tabindex="-1" aria-hidden="true">
+      {% for i in r.paginas %}<img src="{{ rel(i) }}" alt="" width="749" height="1058">{% endfor %}
+      <img src="{{ rel(r.portada) }}" alt="" width="720" height="1018">
+    </a>
+    <div class="revista__texto">
+      <p class="antetitulo">{{ r.etiqueta }}</p>
+      <h2 class="revista__titulo"><a href="{{ rel(r.ruta) }}">{{ r.titulo }}</a></h2>
+      <p class="revista__bajada">{{ r.texto }}</p>
+      <div class="botones">
+        <a class="boton" href="{{ rel(r.ruta) }}">{{ r.leer }}</a>
+        <button type="button" class="boton boton--linea" id="revista-bajar" aria-expanded="false" aria-controls="revista-descarga">{{ r.bajar }}</button>
+      </div>
+      <div class="descarga" id="revista-descarga" data-descarga hidden></div>
+      <script src="{{ rel(r.ruta ~ 'descarga.js') }}"></script>
+      <script>
+        document.getElementById('revista-bajar').addEventListener('click', function () {
+          var c = document.getElementById('revista-descarga'); c.hidden = !c.hidden; this.setAttribute('aria-expanded', String(!c.hidden));
+          if (!c.hidden) { var i = c.querySelector('input[type=email], .descarga__pdf'); if (i) i.focus({ preventScroll: true }); c.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+        });
+      </script>
+    </div>
+  </div>
+</section>
+{% endif %}
 {% if sitio.publicidad and sitio.publicidad.portada_arriba %}{{ p.publi('envoltura publi--portada', sitio.publicidad.portada_arriba) }}{% endif %}
 {% if destacada %}
 <section class="destacada">

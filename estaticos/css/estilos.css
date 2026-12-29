@@ -288,6 +288,49 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   background: rgba(0, 0, 0, .55); color: #FFFFFF; padding: 2px 6px;
 }
 
+/* ---------------------------------------------------------------- la revista, arriba del todo en la portada */
+.revista { background: #0B1B33; color: #FFFFFF; overflow: hidden; }
+.revista__in {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: clamp(20px, 5vw, 72px); align-items: center; padding-block: clamp(26px, 4vw, 46px);
+}
+.revista__pila { position: relative; display: block; width: min(300px, 74%); margin-inline: auto; }
+.revista__pila img { width: 100%; box-shadow: 0 16px 38px rgba(0, 0, 0, .5); transition: transform .35s ease; }
+.revista__pila img:not(:last-child) { position: absolute; inset: 0; height: 100%; }
+.revista__pila img:last-child { position: relative; }
+.revista__pila img:nth-child(1) { transform: translateX(-24%) rotate(-9deg); }
+.revista__pila img:nth-child(2) { transform: translateX(24%) rotate(9deg); }
+.revista__pila:hover img:nth-child(1) { transform: translateX(-29%) rotate(-11deg); }
+.revista__pila:hover img:nth-child(2) { transform: translateX(29%) rotate(11deg); }
+.revista .antetitulo { color: var(--lima); }
+.revista__texto { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.revista__titulo { font-family: var(--f-titular); font-weight: 800; line-height: .92; letter-spacing: -.01em; font-size: clamp(2.7rem, 7.4vw, 5.6rem); }
+.revista__titulo a { text-decoration: none; }
+.revista__bajada { margin: 0; font-family: var(--f-texto); font-size: clamp(1.08rem, 1.7vw, 1.32rem); line-height: 1.45; color: #D5DEEB; max-width: 40ch; }
+@media (max-width: 640px) {
+  .revista__in { grid-template-columns: 37% minmax(0, 1fr); gap: 16px 18px; align-items: center; padding-block: 22px; }
+  .revista__pila { width: 100%; }
+  .revista__pila img:not(:last-child) { display: none; }
+  .revista__texto { display: contents; }
+  .revista .antetitulo { grid-column: 2; align-self: end; }
+  .revista__pila { grid-row: 1 / span 3; }
+  .revista__titulo, .revista__bajada { grid-column: 2; }
+  .revista__bajada { align-self: start; font-size: 1.02rem; }
+  .revista .botones { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; margin-top: 2px; }
+  .revista .boton { text-align: center; padding-inline: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .revista__pila img { transition: none; } }
+.revista .boton { cursor: pointer; }
+.descarga { background: #14284A; border-left: 5px solid var(--lima); border-radius: var(--radio); padding: 18px 20px 20px; max-width: 560px; }
+.descarga[hidden] { display: none; }
+.descarga__titulo { margin: 0 0 4px; font-family: var(--f-titular); font-weight: 800; font-size: 1.7rem; line-height: 1; }
+.descarga__texto, .descarga__msg { margin: 0 0 14px; font-family: var(--f-texto); font-size: 1.08rem; line-height: 1.45; color: #D5DEEB; }
+.descarga__msg { margin: 10px 0 0; color: #FFD2A8; }
+.descarga__form { display: flex; flex-wrap: wrap; gap: 8px; }
+.descarga__form input[type=email] { flex: 1 1 220px; min-width: 0; min-height: 48px; padding: 0 14px; font: inherit; font-size: 1rem; color: #0F1B2D; background: #FFFFFF; border: 0; border-radius: var(--radio); }
+.descarga .boton { flex: 0 0 auto; }
+@media (max-width: 640px) { .descarga { grid-column: 1 / -1; max-width: none; } .descarga__form input[type=email], .descarga .boton { flex: 1 1 100%; } }
+
 /* ---------------------------------------------------------------- noticia destacada */
 /* banners de publicidad (portada y final de noticia) */
 .publi--portada { padding-top: clamp(16px, 3vw, 28px); }

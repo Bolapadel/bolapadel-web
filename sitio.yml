@@ -76,3 +76,26 @@ textos:
     newsletter: "Every week, in your inbox: what happened in padel and what I think about it. Written in Spanish."
     podcast: "An unscripted padel roundtable with contributors in Spain and Argentina. Forty to forty-five minutes, in Spanish."
     podcast_datos: ["Unscripted roundtable", "40-45 min", "Spain · Argentina"]
+
+# La revista: bloque arriba del todo en la portada, en los dos idiomas, y sus dos páginas en el sitemap
+# (borrar «revista» entero para quitarlo; sin «en», solo sale en la portada española)
+revista:
+  fecha: "2026-12-30"
+  es:
+    ruta: "especial-2026/"
+    portada: "img/especial-2026/portada.jpg"
+    paginas: ["img/especial-2026/pagina-6.jpg", "img/especial-2026/pagina-73.jpg"]
+    etiqueta: "La revista de Bola Pádel"
+    titulo: "Especial 2026"
+    texto: "La temporada entera en cien páginas: quién ganó, quién cambió de pareja y quién dijo adiós. Gratis."
+    leer: "Leer la revista"
+    bajar: "Descargar PDF"
+  en:
+    ruta: "en/2026-special/"
+    portada: "img/especial-2026/portada-en.jpg"
+    paginas: ["img/especial-2026/pagina-6-en.jpg", "img/especial-2026/pagina-73-en.jpg"]
+    etiqueta: "The Bola Pádel magazine"
+    titulo: "2026 Special"
+    texto: "The whole season in one hundred pages: who won, who changed partners and who said goodbye. Free."
+    leer: "Read the magazine"
+    bajar: "Download PDF"

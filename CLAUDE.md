@@ -55,6 +55,10 @@ Nada se publica sin el OK de Luis. Primero se le enseña la noticia redactada; s
 - Las versiones móviles son la parte del banner con el logo y el código, para que se lea.
 - **Banner fijo de PadelPROShop** (Luis, 1/12: el anterior, negro con píldora azul y jugador, era «horroroso»; le gustaba el de la Black Week): lo hizo Claude con el estilo de la Black Week (negro con luz dorada, cupón en forma de ticket, «Tu próxima pala», «-10 % Código dto: BOLAPADEL»; en ordenador, círculo crema «Ir a la tienda»). Logo sacado del banner anterior. Sin fotos de palas de otras marcas (Acepad es colaboradora). Fuente: Plus Jakarta Sans. El banner de Samogrip lo rediseñó Claude a partir del de Luis (fondo kraft, cupón BOLAPADEL10).
 
+## La revista (Especial 2026)
+- Sale para todo el mundo el 30/12/2026 a las 10:00 (Luis, 29/12: el 31 la gente no está pendiente de las redes). Bloque arriba del todo en la portada, en los dos idiomas: `sitio.yml` → `revista` (borrarlo entero para quitarlo). Las dos páginas van también en el sitemap.
+- Las páginas de la revista (`estaticos/especial-2026/` y `estaticos/en/2026-special/`) se generan fuera de este repo. No editarlas a mano: cómo se corrigen, en el documento `especial-2026-web.md` del proyecto de Claude.
+
 ## Franja de PalaReview, siempre arriba
 - Luis, 29/12: «Palareview no quiero que esté en el menú. Quiero que tenga su propio banner siempre visible en la parte de arriba. La forma en la que está en la portada de la revista me gusta». Es la franja verde de la portada del Especial 2026: logo en un círculo blanco, «Encuentra tu pala» y «palareview.com →». Va lo primero en todas las páginas, por encima de la barra azul, y **se queda fija al bajar**. En inglés, «Find your racket» → palareview.com/en/.
 - **No vuelve al menú**, ni en ordenador ni en el móvil. En el pie sigue el enlace «Buscador de palas». En el visor de la revista (`especial-2026/`) no va: ya la lleva la portada.

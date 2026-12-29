@@ -457,6 +457,11 @@ class Constructor:
         # 404 (solo en español, con enlace a ambas portadas)
         self.escribir("404.html", "404.html", "es", {"es": "", "en": "en/"},
                       titulo_pagina="404", descripcion="")
+        # la revista digital (sus páginas están hechas, en estaticos/): solo entra en el sitemap
+        revista = self.sitio.get("revista") or {}
+        alternos = {i: revista[i]["ruta"] for i in IDIOMAS if revista.get(i)}
+        for i in alternos:
+            self.paginas.append((alternos[i], alternos, revista.get("fecha")))
         self.sitemap()
         self.sitemap_noticias()
         # tarjetas para Instagram y TikTok (docs/img/redes/<slug>-ig.jpg y -tt.jpg)

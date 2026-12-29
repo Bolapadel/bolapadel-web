@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Bola Pádel" href="feed.xml">
 <link rel="stylesheet" href="../css/fuentes.css">
-<link rel="stylesheet" href="../css/estilos.css?v=0b56df9a">
+<link rel="stylesheet" href="../css/estilos.css?v=e22ffc4e">
 </head>
 <body>
 <a class="saltar" href="#contenido">Skip to content</a>
@@ -53,6 +53,30 @@
 </header>
 
 <main id="contenido">
+<section class="revista">
+  <div class="envoltura revista__in">
+    <a class="revista__pila" href="2026-special/" tabindex="-1" aria-hidden="true">
+<img src="../img/especial-2026/pagina-6-en.jpg" alt="" width="749" height="1058"><img src="../img/especial-2026/pagina-73-en.jpg" alt="" width="749" height="1058">      <img src="../img/especial-2026/portada-en.jpg" alt="" width="720" height="1018">
+    </a>
+    <div class="revista__texto">
+      <p class="antetitulo">The Bola Pádel magazine</p>
+      <h2 class="revista__titulo"><a href="2026-special/">2026 Special</a></h2>
+      <p class="revista__bajada">The whole season in one hundred pages: who won, who changed partners and who said goodbye. Free.</p>
+      <div class="botones">
+        <a class="boton" href="2026-special/">Read the magazine</a>
+        <button type="button" class="boton boton--linea" id="revista-bajar" aria-expanded="false" aria-controls="revista-descarga">Download PDF</button>
+      </div>
+      <div class="descarga" id="revista-descarga" data-descarga hidden></div>
+      <script src="2026-special/descarga.js"></script>
+      <script>
+        document.getElementById('revista-bajar').addEventListener('click', function () {
+          var c = document.getElementById('revista-descarga'); c.hidden = !c.hidden; this.setAttribute('aria-expanded', String(!c.hidden));
+          if (!c.hidden) { var i = c.querySelector('input[type=email], .descarga__pdf'); if (i) i.focus({ preventScroll: true }); c.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+        });
+      </script>
+    </div>
+  </div>
+</section>
 <div class="publi envoltura publi--portada">
   <p class="publi__eti">Advertisement</p>
   <a class="publi__enlace" href="https://padelproshop.com/discount/BOLAPADEL" target="_blank" rel="sponsored noopener" data-publi>
