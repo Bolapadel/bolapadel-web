@@ -41,7 +41,9 @@
   --ancho-texto: 680px;
   --radio: 2px;
   --inclinacion: -7deg;       /* la misma inclinación del logo */
+  --franja: 48px;             /* alto de la franja de PalaReview, siempre visible arriba */
 }
+@media (min-width: 760px) { :root { --franja: 56px; } }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -86,7 +88,7 @@
 
 /* ---------------------------------------------------------------- base */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--franja); }
 body {
   margin: 0;
   background: var(--bg);
@@ -110,7 +112,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .saltar {
   position: absolute; left: 12px; top: -60px; z-index: 20;
-  background: var(--lima); color: var(--sobre-lima);
+  background: var(--sobre-lima); color: #FFFFFF;   /* oscuro: aparece encima de la franja verde */
   padding: 8px 14px; font-weight: 600; text-decoration: none;
 }
 .saltar:focus { top: 12px; }
@@ -150,6 +152,34 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .enlace-flecha::after { content: " →"; }
 .enlace-flecha:hover { text-decoration: underline; text-underline-offset: 4px; }
 
+/* ---------------------------------------------------------------- franja de PalaReview */
+/* Como en la portada del Especial 2026 y siempre a la vista: se queda arriba al bajar por la página (Luis, 29/12) */
+.franja {
+  position: sticky; top: 0; z-index: 15; display: block;
+  background: var(--lima); color: var(--sobre-lima); text-decoration: none;
+  font-family: 'Barlow Condensed', var(--f-titular); font-weight: 800; line-height: 1;
+  font-size: clamp(.96rem, 4.8vw, 1.22rem);
+}
+.franja__in { display: flex; align-items: center; gap: 10px; height: var(--franja); white-space: nowrap; }
+.franja__logo { flex: none; width: 35px; height: 35px; border-radius: 50%; background: #FFFFFF; }
+.franja__lema { text-transform: uppercase; }
+.franja__web { margin-left: auto; display: inline-flex; align-items: center; gap: .3em; }
+.franja__web svg {
+  flex: none; width: .88em; height: .61em; margin-top: .1em; overflow: visible;
+  fill: none; stroke: currentColor; stroke-width: 4; transition: transform .2s ease;
+}
+@media (hover: hover) {
+  .franja:hover { background: var(--lima-hover); }
+  .franja:hover .franja__web svg { transform: translateX(4px); }
+}
+.franja:focus-visible { outline: 3px solid var(--sobre-lima); outline-offset: -6px; }
+@media (min-width: 760px) {
+  .franja { font-size: 1.55rem; }
+  .franja__in { gap: 14px; }
+  .franja__logo { width: 41px; height: 41px; }
+}
+@media print { .franja { position: static; } }
+
 /* ---------------------------------------------------------------- avisos y barra superior */
 .aviso-preview {
   background: var(--lima); color: var(--sobre-lima);
@@ -169,8 +199,6 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   padding: 3px 10px;
 }
 .idioma:hover { background: rgba(255, 255, 255, .12); }
-/* Buscador de palas (PalaReview): en el menú en ordenador; en el móvil, en una línea propia debajo del menú para no tapar la newsletter */
-.cabecera__palas { display: none; }
 
 /* ---------------------------------------------------------------- cabecera */
 .cabecera { background: var(--superficie); border-bottom: 4px solid var(--azul); }
@@ -206,13 +234,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   }
   .menu::-webkit-scrollbar { display: none; }
   .menu a { font-size: 1.02rem; padding: 10px 10px; flex: none; }
-  .menu a.menu__nl { margin-left: auto; padding: 7px 12px; margin-block: 4px; }
-  .menu a.menu__palas { display: none; }
-  .cabecera__palas {
-    display: block; font-family: var(--f-titular); font-weight: 700; font-size: 1.02rem;
-    letter-spacing: .04em; text-transform: uppercase; text-decoration: none;
-    color: var(--tinta); padding: 8px 10px 10px; margin-top: 2px; border-top: 1px solid var(--linea);
-  }
+  .menu a.menu__nl { margin-left: auto; padding: 7px 12px; margin-block: 0 8px; }
 }
 
 /* ---------------------------------------------------------------- portadas (tipográficas o con foto) */
@@ -498,7 +520,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tabla tr:nth-child(even) td { background: var(--fila); }
 .tabla td:last-child { font-weight: 800; white-space: nowrap; font-size: 1.15rem; }
 
-.noticia__lado { display: flex; flex-direction: column; gap: 26px; position: sticky; top: 24px; }
+.noticia__lado { display: flex; flex-direction: column; gap: 26px; position: sticky; top: calc(var(--franja) + 24px); }
 .lado__titulo {
   margin: 0 0 10px; font-size: .72rem; font-weight: 600; letter-spacing: .14em;
   text-transform: uppercase; color: var(--gris);

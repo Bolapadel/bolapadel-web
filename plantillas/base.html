@@ -44,6 +44,13 @@
 <body>
 {% endif %}
 <a class="saltar" href="#contenido">{{ 'Saltar al contenido' if idioma == 'es' else 'Skip to content' }}</a>
+<a class="franja" href="{{ t.palas_url }}" target="_blank" rel="noopener">
+  <span class="envoltura franja__in">
+    <img class="franja__logo" src="{{ rel('img/palareview.png') }}" alt="" width="40" height="40">
+    <span class="franja__lema">{{ t.palas_lema }}</span>
+    <span class="franja__web">palareview.com <svg viewBox="0 0 26 18" aria-hidden="true" focusable="false"><path d="M1 9h22M15.5 1.5 23 9l-7.5 7.5"/></svg></span>
+  </span>
+</a>
 {% if preview %}
 <div class="aviso-preview"><div class="envoltura">{{ t.preview }}</div></div>
 {% endif %}
@@ -62,10 +69,8 @@
       {% for clave, nombre, url in secciones %}
       <a href="{{ rel(url) }}"{% if seccion_activa == clave %} aria-current="page"{% endif %}>{{ nombre }}</a>
       {% endfor %}
-      <a class="menu__palas" href="{{ t.palas_url }}" target="_blank" rel="noopener">{{ t.palas }}</a>
       <a class="menu__nl" href="{{ rel(prefijo ~ 'newsletter/') }}"{% if seccion_activa == 'newsletter' %} aria-current="page"{% endif %}>{{ t.newsletter }}</a>
     </nav>
-    <a class="cabecera__palas" href="{{ t.palas_url }}" target="_blank" rel="noopener">{{ t.palas }}</a>
   </div>
 </header>
 
