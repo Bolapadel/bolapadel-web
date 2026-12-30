@@ -12,7 +12,7 @@ redes:
 
 # Contador de visitas (GoatCounter, sin cookies): el nombre de la cuenta, lo que va delante de .goatcounter.com.
 # Vacío = no cuenta nada.
-contador: ""
+contador: "bolapadel"
 
 newsletter:
   # formulario incrustado de MailerLite «Newsletter» (cuenta 1451964)

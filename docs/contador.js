@@ -2,7 +2,7 @@
    Lo cargan todas las páginas de la web y las dos revistas. construir.py pone aquí el código de la cuenta
    (sitio.yml → contador). Sin código, o fuera de bolapadel.es, no hace nada. */
 (function () {
-  var CODIGO = '';
+  var CODIGO = 'bolapadel';
   if (!/^[a-z0-9-]+$/.test(CODIGO) || !/^(www\.)?bolapadel\.es$/.test(location.hostname)) return;
 
   var s = document.createElement('script');
