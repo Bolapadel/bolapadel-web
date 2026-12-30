@@ -385,6 +385,10 @@ class Constructor:
             shutil.rmtree(SALIDA)
         shutil.copytree(RAIZ / "estaticos", SALIDA)
         (SALIDA / ".nojekyll").write_text("")
+        # contador de visitas: el código de la cuenta sale de sitio.yml (vacío = no cuenta)
+        contador = SALIDA / "contador.js"
+        contador.write_text(contador.read_text(encoding="utf-8").replace(
+            "%CONTADOR%", str(self.sitio.get("contador") or "").strip()), encoding="utf-8")
         if self.sitio.get("dominio"):
             (SALIDA / "CNAME").write_text(self.sitio["dominio"].strip() + "\n")
 

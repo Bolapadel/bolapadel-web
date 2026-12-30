@@ -152,6 +152,9 @@
   });
 })();
 </script>
+{% if not preview %}
+<script src="{{ rel('contador.js') }}" defer></script>
+{% endif %}
 {% if not fragmento %}
 </body>
 </html>
